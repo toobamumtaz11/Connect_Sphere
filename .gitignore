@@ -9,6 +9,8 @@ dist/
 web-build/
 expo-env.d.ts
 
+images/
+app_example/
 # Native
 .kotlin/
 *.orig.*
